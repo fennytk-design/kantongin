@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Semua alamat diarahkan ke index.html (aman kalau nanti ditambah halaman).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
